@@ -46,9 +46,9 @@ foundation for this project's root filesystem and kernel.
   source code for sensor reading, motor control, and Bluetooth command 
   parsing.
 
-## Project Links
-- Buildroot repo: [this repository]
-- Application source repo: [link once created]
+ ## Project Links
+- Buildroot repo: [aeld-final-project](https://github.com/Akshay-ak09/aeld-final-project)
+- Application source repo: [aeld-robot-app](https://github.com/Akshay-ak09/aeld-robot-app)
 - GitHub Projects board: [link once created]
 
 ## Schedule
