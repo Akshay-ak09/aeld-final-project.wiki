@@ -49,7 +49,7 @@ foundation for this project's root filesystem and kernel.
  ## Project Links
 - Buildroot repo: [aeld-final-project](https://github.com/Akshay-ak09/aeld-final-project)
 - Application source repo: [aeld-robot-app](https://github.com/Akshay-ak09/aeld-robot-app)
-- GitHub Projects board: [link once created]
+- GitHub Projects board: []https://github.com/users/Akshay-ak09/projects/1/views/1?system_template=team_planning
 
 ## Schedule
 See [Schedule](Schedule) page.
