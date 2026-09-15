@@ -8,7 +8,7 @@ a custom Buildroot Linux image that handles sensor input, motor control, and
 wireless command processing through user-space applications and kernel 
 drivers, demonstrating a complete embedded Linux development workflow.
 
-<img width="262" height="161" alt="image" src="https://github.com/user-attachments/assets/4c9a95c9-cd1c-4bc3-9a0e-de96cd66fb97" />
+<img width="2720" height="1680" alt="robot_hardware_diagram" src="https://github.com/user-attachments/assets/bc03dbe2-e21c-4627-a32d-79d9deb3c580" />
 
 
 ## Build System
