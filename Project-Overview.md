@@ -8,9 +8,8 @@ a custom Buildroot Linux image that handles sensor input, motor control, and
 wireless command processing through user-space applications and kernel 
 drivers, demonstrating a complete embedded Linux development workflow.
 
-[DIAGRAM: Block diagram showing BeagleBone Black, ultrasonic sensor, motor 
-driver, Bluetooth module, and the Linux application layers communicating 
-with each]
+<img width="262" height="161" alt="image" src="https://github.com/user-attachments/assets/4c9a95c9-cd1c-4bc3-9a0e-de96cd66fb97" />
+
 
 ## Build System
 Buildroot
